@@ -1,14 +1,14 @@
-# Web Development
+# Desarrollo Web
 
-This section contains evidence of practical activities completed during my web development training, including exercises and the application of fundamental concepts.
+Esta sección contiene evidencias de las actividades prácticas realizadas durante mi formación en desarrollo web, incluyendo ejercicios y la aplicación de conceptos fundamentales.
 
-The purpose is to document the knowledge acquired and demonstrate my introduction to web technologies as part of my broader technical education.
+Su propósito es documentar los conocimientos adquiridos y demostrar mi introducción a las tecnologías web como parte de mi formación técnica.
 
-## Evidence
+## Evidencias
 
-- Practical web development activities.
-- Exercises and learning outcomes.
+- Actividades prácticas de desarrollo web.
+- Ejercicios y resultados de aprendizaje.
 
-## Purpose
+## Propósito
 
-To document my progress, strengthen my technical skills, and maintain a record of the practical experience gained throughout my learning process.
+Documentar mi progreso, fortalecer mis habilidades técnicas y mantener un registro de la experiencia práctica adquirida a lo largo de mi proceso de aprendizaje.
