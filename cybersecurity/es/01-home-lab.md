@@ -9,7 +9,8 @@ Documentar las características del equipo que utilizaré como computadora princ
 | Característica | Información |
 |---|---|
 | Sistema operativo | Windows |
-| Procesador | Pendiente de verificar |
+| Procesador | AMD Ryzen 3 5300U with Radeon Graphics, 2600 Mhz, 4 procesadores principales, 8 procesadores lógicos
+ |
 | Memoria RAM | Pendiente de verificar |
 | Almacenamiento interno disponible | Pendiente de verificar |
 | Arquitectura del sistema | Pendiente de verificar |
