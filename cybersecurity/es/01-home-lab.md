@@ -10,10 +10,10 @@ Documentar las características del equipo que utilizaré como computadora princ
 |---|---|
 | Sistema operativo | Windows |
 | Procesador | AMD Ryzen 3 5300U |
-| Memoria RAM | Pendiente de verificar |
-| Almacenamiento interno disponible | Pendiente de verificar |
-| Arquitectura del sistema | Pendiente de verificar |
-| Almacenamiento externo | Pendiente de verificar |
+| Memoria RAM | 12.0 GB |
+| Almacenamiento interno disponible | 56.9 GB |
+| Arquitectura del sistema | Sistema operativo de 64 bits, procesador x64 |
+| Almacenamiento externo | 671 GB |
 
 ## 3. Evaluación del equipo
 
