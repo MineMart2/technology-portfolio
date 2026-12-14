@@ -1,14 +1,36 @@
+# Cybersecurity Portfolio
 
-# Cybersecurity
+Welcome to my cybersecurity portfolio.
 
-This section contains documentation, research, practical exercises, and projects related to cybersecurity.
+This repository documents my learning journey and practical experience in cybersecurity.
 
-## Topics
-- Cybersecurity fundamentals
-- Security principles and best practices
-- Threats and vulnerabilities
-- Network security
-- Security analysis
+My goal is to develop technical skills through hands-on exercises, controlled laboratory environments, security investigations, and technical documentation.
 
-## Learning Focus
-Developing technical knowledge and practical skills in cybersecurity through continuous learning, research, and hands-on exercises.
+## Areas of Learning
+
+- Cybersecurity Fundamentals
+- Network Security
+- Linux and Windows Security
+- Threat Analysis
+- Vulnerability Assessment
+- Incident Response
+- Security Monitoring
+
+## Practical Approach
+
+My learning process follows this methodology:
+
+1. Learn the concepts.
+2. Build and configure laboratory environments.
+3. Perform controlled security exercises.
+4. Collect and analyze evidence.
+5. Document findings.
+6. Identify improvements and lessons learned.
+
+## Documentation Languages
+
+This portfolio includes Spanish and English documentation to support my technical learning and the development of my IT English skills.
+
+## Disclaimer
+
+All practical security exercises are conducted in controlled environments and on systems authorized for testing.
