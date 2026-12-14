@@ -1,2 +1,3 @@
 # technology-portfolio
-Personal technology portfolio featuring projects, research, practical exercises, and documentation in cybersecurity, networking, programming, artificial intelligence, and IT fundamentals.
+
+Portafolio tecnológico personal que reúne proyectos, investigaciones, ejercicios prácticos y documentación en ciberseguridad, redes, programación, inteligencia artificial y fundamentos de tecnologías de la información.
