@@ -49,9 +49,8 @@ This environment will be used for Linux system administration, networking fundam
 
 The following visual evidence will be added:
 
-- [ ] Screenshot of the virtual machine in VirtualBox.
-- [ ] Screenshot of Linux Mint XFCE running.
-- [ ] Screenshot of the virtual machine resource configuration.
+- [x] Screenshot of the virtual machine in VirtualBox.
+- [x] Screenshot of Linux Mint XFCE running.
 
 ## 7. Learning Outcomes
 
