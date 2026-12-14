@@ -1,13 +1,13 @@
-# Game Development
+# Desarrollo de Videojuegos
 
-This section contains evidence of practical activities and exercises related to game development, documenting the concepts, tools, and techniques explored throughout my learning process.
+Esta sección contiene evidencias de actividades y ejercicios prácticos relacionados con el desarrollo de videojuegos. En ella se documentan los conceptos, herramientas y técnicas exploradas durante mi proceso de aprendizaje.
 
-## Evidence
+## Evidencias
 
-- Game development exercises and activities.
-- Practical implementations and learning outcomes.
-- Documentation of completed projects.
+- Ejercicios y actividades de desarrollo de videojuegos.
+- Implementaciones prácticas y resultados de aprendizaje.
+- Documentación de proyectos realizados.
 
-## Purpose
+## Propósito
 
-To develop technical skills, explore game development concepts, and document practical experience as part of my ongoing technology education.
+Desarrollar habilidades técnicas, explorar conceptos de desarrollo de videojuegos y documentar la experiencia práctica como parte de mi formación continua en tecnología.
