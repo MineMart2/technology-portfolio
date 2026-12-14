@@ -21,11 +21,11 @@ En esta etapa se analizarán los recursos disponibles para determinar qué herra
 
 ## 4. Próximas actividades
 
-- [ x ] Verificar las especificaciones del equipo.
-- [ x ] Comprobar si la virtualización está habilitada.
-- [ x ] Evaluar el almacenamiento disponible.
-- [ x ] Seleccionar e instalar el software de virtualización.
-- [  ] Preparar la primera máquina virtual.
+- [x] Verificar las especificaciones del equipo.
+- [x] Comprobar si la virtualización está habilitada.
+- [x] Evaluar el almacenamiento disponible.
+- [x] Seleccionar e instalar el software de virtualización.
+- [ ] Preparar la primera máquina virtual.
 
 ## 5. Observaciones
 
