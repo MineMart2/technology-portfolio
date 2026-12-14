@@ -49,9 +49,8 @@ Este entorno se utilizará para realizar ejercicios de administración de sistem
 
 Se incorporarán las siguientes evidencias visuales:
 
-- [ ] Captura de la máquina virtual registrada en VirtualBox.
-- [ ] Captura de Linux Mint XFCE funcionando.
-- [ ] Captura de la configuración de recursos de la máquina virtual.
+- [x] Captura de la máquina virtual registrada en VirtualBox.
+- [x] Captura de Linux Mint XFCE funcionando.
 
 ## 7. Aprendizajes
 
