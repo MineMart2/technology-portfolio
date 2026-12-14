@@ -1,36 +1,36 @@
-# Cybersecurity Portfolio
+# Portafolio de Ciberseguridad
 
-Welcome to my cybersecurity portfolio.
+¡Bienvenido a mi portafolio de ciberseguridad!
 
-This repository documents my learning journey and practical experience in cybersecurity.
+Este repositorio documenta mi proceso de aprendizaje y experiencia práctica en el área de la ciberseguridad.
 
-My goal is to develop technical skills through hands-on exercises, controlled laboratory environments, security investigations, and technical documentation.
+Mi objetivo es desarrollar habilidades técnicas mediante ejercicios prácticos, entornos de laboratorio controlados, investigaciones de seguridad y documentación técnica.
 
-## Areas of Learning
+## Áreas de aprendizaje
 
-- Cybersecurity Fundamentals
-- Network Security
-- Linux and Windows Security
-- Threat Analysis
-- Vulnerability Assessment
-- Incident Response
-- Security Monitoring
+- Fundamentos de ciberseguridad
+- Seguridad de redes
+- Seguridad en Linux y Windows
+- Análisis de amenazas
+- Evaluación de vulnerabilidades
+- Respuesta a incidentes
+- Monitoreo de seguridad
 
-## Practical Approach
+## Enfoque práctico
 
-My learning process follows this methodology:
+Mi proceso de aprendizaje sigue la siguiente metodología:
 
-1. Learn the concepts.
-2. Build and configure laboratory environments.
-3. Perform controlled security exercises.
-4. Collect and analyze evidence.
-5. Document findings.
-6. Identify improvements and lessons learned.
+1. Aprender los conceptos fundamentales.
+2. Crear y configurar entornos de laboratorio.
+3. Realizar ejercicios de seguridad controlados.
+4. Recopilar y analizar evidencias.
+5. Documentar los hallazgos.
+6. Identificar mejoras y lecciones aprendidas.
 
-## Documentation Languages
+## Idioma de la documentación
 
-This portfolio includes Spanish and English documentation to support my technical learning and the development of my IT English skills.
+Toda la documentación de este portafolio está redactada en español.
 
-## Disclaimer
+## Aviso de seguridad
 
-All practical security exercises are conducted in controlled environments and on systems authorized for testing.
+Todos los ejercicios prácticos de seguridad se realizan en entornos controlados y en sistemas autorizados para pruebas.
